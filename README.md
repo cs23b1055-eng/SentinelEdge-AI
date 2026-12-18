@@ -5,6 +5,14 @@ A neural network written from scratch in C++ flags suspicious network flows. An
 [OpenMinion](https://github.com/openminion/openminion) 0.1 agent then investigates an alert and writes an incident
 report for a person to act on.
 
+## 🎥 Demo Video
+
+Watch the SentinelEdge AI demonstration on YouTube:
+
+[**▶ Watch the SentinelEdge AI Demo**](https://www.youtube.com/watch?v=ToQpXrGqmiY)
+
+The video demonstrates the project's workflow, key features, and implementation.
+
 Hackathon notes: [building blocks tested](BUILDING_BLOCKS_TESTED.md) · [what we learned](WHAT_WE_LEARNED.md) ·
 [quick start](#sentineledge-ai-investigation-agent-openminion-01)
 
