@@ -13,7 +13,7 @@ Watch the SentinelEdge AI demonstration on YouTube:
 
 The video demonstrates the project's workflow, key features, and implementation.
 
-Hackathon notes: [building blocks tested](BUILDING_BLOCKS_TESTED.md) · [what we learned](WHAT_WE_LEARNED.md) ·
+Hackathon materials: [submission summary](HACKATHON_SUBMISSION.md) · [building blocks tested](BUILDING_BLOCKS_TESTED.md) · [what we learned](WHAT_WE_LEARNED.md) ·
 [quick start](#sentineledge-ai-investigation-agent-openminion-01)
 
 ## Detection engine
@@ -85,6 +85,7 @@ Rebuild from scratch: `./run.sh data` (analysis + split + preprocessing), `./run
 `integration/engine.py` ctypes bridge · `dashboard/app.py` · `preprocessing/` dataset scripts ·
 `evaluation/` experiments, final training, benchmark · `models/` trained model + preprocessing.json ·
 `results/` all measured outputs · `documentation/` reports · `tests/`.
+
 The original dataset (`../MachineLearningCVE`) is only ever read.
 
 ## Important limitations
